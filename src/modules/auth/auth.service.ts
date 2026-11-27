@@ -1,5 +1,8 @@
 import { pool } from "../../db/index.js";
-import bcrypt from 'bcrypt';import jwt from "jsonwebtoken"
+import bcrypt from 'bcrypt';
+// import { config } from "dotenv";
+import jwt from "jsonwebtoken"
+import config from "../../config/index.js";
 
 const loginUserIntoDB = async (payload: { email: string; password: string }) => { 
     const { email, password } = payload;
@@ -28,7 +31,7 @@ const loginUserIntoDB = async (payload: { email: string; password: string }) => 
     }
         
     
-    const accessToken = jwt.sign(jwtPayload, 'hfuurehthhtt', {
+    const accessToken = jwt.sign(jwtPayload, config.jwt_secret as string, {
         expiresIn:'1d'
     })
      delete user.rows[0].password;
