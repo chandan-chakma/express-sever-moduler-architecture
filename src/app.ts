@@ -1,5 +1,7 @@
 import express, { type Application, type Request, type Response } from 'express';
 import fs from "fs"
+import cors from "cors";
+import cookieParser from "cookie-parser";
 import { runInNewContext } from 'node:vm';
 const app:Application = express();
 const port = 3000;
@@ -8,9 +10,15 @@ import { userRoute } from './modules/users/user.route.js';
 import { profileRoute } from './modules/profile/profile.route.js';
 import { authRoute } from './modules/auth/auth.route.js';
 import logger from './middleware/logger.js';
-
+import globalErrorHandler from './middleware/globalErrorHandler.js';
+const corsOptions = {
+    origin: ["http://localhost:3000"],
+    optionsSuccessStatus:200,
+}
 app.use(express.json())
 app.use(logger) //loging
+app.use(cors(corsOptions))
+app.use(cookieParser());
 // const pool = new Pool({
 //     connectionString: config.connectionString
 
@@ -38,6 +46,7 @@ app.use(logger) //loging
     // }
 // }
 
+// Global Error Handling Middleware
 
 app.get('/', (req:Request, res: Response) => { 
     // console.log('server is oppent');
@@ -59,7 +68,7 @@ app.use('/api/v1/profiles', profileRoute);
 app.use('/api/v1/auth',authRoute)
 
 
-
+app.use(globalErrorHandler)
 
 // app.get('/api/v1/users', async (req: Request, res: Response) => { 
 //     try {

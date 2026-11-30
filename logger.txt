@@ -229,3 +229,73 @@ Method: POST | URL: /api/v1/users | Time: 1795887965399
 Method: POST | URL: /api/v1/auth/login | Time: 1795887977626
 
 Method: GET | URL: /api/v1/users | Time: 1795887992375
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795973331637
+
+Method: GET | URL: /api/v1/users | Time: 1795973340203
+
+Method: PUT | URL: /api/v1/users/1 | Time: 1795973349183
+
+Method: GET | URL: /api/v1/users | Time: 1795973419877
+
+Method: PUT | URL: /api/v1/users/1 | Time: 1795973458731
+
+Method: PUT | URL: /api/v1/users/1 | Time: 1795973482805
+
+Method: PUT | URL: /api/v1/users/1 | Time: 1795973503110
+
+Method: PUT | URL: /api/v1/users/1 | Time: 1795973590121
+
+Method: GET | URL: /api/v1/users | Time: 1795973612406
+
+Method: GET | URL: /api/v1/users | Time: 1795974966348
+
+Method: GET | URL: /api/v1/users | Time: 1795975176378
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795977130171
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795977158940
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795977170041
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795977196562
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795977261463
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795977280699
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795977312420
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795977372934
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795977911691
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795978450960
+
+Method: POST | URL: /api/v1/auth/refresh-token | Time: 1795978535957
+
+Method: POST | URL: /api/v1/auth/refresh-token | Time: 1795978648678
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795978717739
+
+Method: POST | URL: /api/v1/auth/refresh-token | Time: 1795978724753
+
+Method: POST | URL: /api/v1/auth/refresh-token | Time: 1795978756141
+
+Method: POST | URL: /api/v1/auth/refresh-token | Time: 1795978854051
+
+Method: POST | URL: /api/v1/auth/refresh-token | Time: 1795979163099
+
+Method: POST | URL: /api/v1/auth/refresh-token | Time: 1795980138190
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795980152426
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795980180840
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795980407791
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795980583137
+
+Method: POST | URL: /api/v1/auth/refresh-token | Time: 1795980660306
+
+Method: POST | URL: /api/v1/auth/login | Time: 1795981163700
